@@ -1,0 +1,14 @@
+/Users/dasta/Practice2/bin/Debug/net10.0/Practice2
+/Users/dasta/Practice2/bin/Debug/net10.0/Practice2.deps.json
+/Users/dasta/Practice2/bin/Debug/net10.0/Practice2.runtimeconfig.json
+/Users/dasta/Practice2/bin/Debug/net10.0/Practice2.dll
+/Users/dasta/Practice2/bin/Debug/net10.0/Practice2.pdb
+/Users/dasta/Practice2/obj/Debug/net10.0/Practice2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dasta/Practice2/obj/Debug/net10.0/Practice2.AssemblyInfoInputs.cache
+/Users/dasta/Practice2/obj/Debug/net10.0/Practice2.AssemblyInfo.cs
+/Users/dasta/Practice2/obj/Debug/net10.0/Practice2.csproj.CoreCompileInputs.cache
+/Users/dasta/Practice2/obj/Debug/net10.0/Practice2.dll
+/Users/dasta/Practice2/obj/Debug/net10.0/refint/Practice2.dll
+/Users/dasta/Practice2/obj/Debug/net10.0/Practice2.pdb
+/Users/dasta/Practice2/obj/Debug/net10.0/Practice2.genruntimeconfig.cache
+/Users/dasta/Practice2/obj/Debug/net10.0/ref/Practice2.dll
